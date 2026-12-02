@@ -16,6 +16,7 @@ No outside data are needed. The notebook generates the physics-based image datas
 ## Contents
 * `Paper1_Polymer_Morphology_Colab.ipynb`: the Colab notebook (data generation, models, results and figures).
 * `results/`: result tables (CSV), `results.json` and the figures used in the paper (`results/figures/`, PDF and PNG).
+* figures/make_fig1.py regenerates Figure 1 of the paper (python make_fig1.py)
 * `requirements.txt`: Python packages imported by the code (Colab already provides most of them).
 
 ## Licence
